@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552515488369",
+    "project_id": "clickcopy-d69f1",
+    "storage_bucket": "clickcopy-d69f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552515488369:android:9e09bce23f02f72905e9d0",
+        "android_client_info": {
+          "package_name": "com.example.clickcopy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCId_W3and7lGtZlNWsVymmUfqKoo3ziKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
