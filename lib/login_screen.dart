@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'dart:math';
-import 'user_details_screen.dart';
 import 'clipboard_sync_screen.dart';
 import 'signup_screen.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -40,13 +39,12 @@ class _LoginScreenState extends State<LoginScreen>
       try {
         await FirebaseAuth.instance.signInWithEmailAndPassword(
           email: _emailController.text.trim(),
-          password: _usernameController.text.trim(), // Use password field if you add one
+          password: _usernameController.text
+              .trim(), // Use password field if you add one
         );
         Navigator.pushReplacement(
           context,
-          MaterialPageRoute(
-            builder: (context) => const ClipboardSyncScreen(),
-          ),
+          MaterialPageRoute(builder: (context) => const ClipboardSyncScreen()),
         );
       } catch (e) {
         ScaffoldMessenger.of(context).showSnackBar(
@@ -96,8 +94,9 @@ class _LoginScreenState extends State<LoginScreen>
                     TextFormField(
                       controller: _usernameController,
                       decoration: const InputDecoration(labelText: 'Username'),
-                      validator: (value) =>
-                          value == null || value.isEmpty ? 'Enter username' : null,
+                      validator: (value) => value == null || value.isEmpty
+                          ? 'Enter username'
+                          : null,
                     ),
                     const SizedBox(height: 16),
                     TextFormField(
@@ -116,7 +115,9 @@ class _LoginScreenState extends State<LoginScreen>
                       onPressed: () {
                         Navigator.push(
                           context,
-                          MaterialPageRoute(builder: (context) => const SignupScreen()),
+                          MaterialPageRoute(
+                            builder: (context) => const SignupScreen(),
+                          ),
                         );
                       },
                       child: const Text('Don\'t have an account? Sign Up'),
