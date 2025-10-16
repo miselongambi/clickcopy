@@ -1,8 +1,5 @@
 plugins {
     id("com.android.application")
-    // START: FlutterFire Configuration
-    id("com.google.gms.google-services")
-    // END: FlutterFire Configuration
     id("kotlin-android")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
@@ -43,5 +40,5 @@ android {
 }
 
 flutter {
-    source = "c:\\Users\\missl\\Documents\\flutter projects\\clickcopy\\clickcopy\\android\\app"
+    source = "../.."
 }
